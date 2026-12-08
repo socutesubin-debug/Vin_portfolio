@@ -56,7 +56,12 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     slug: 'le-labo',
     title: 'LE LABO',
     label: 'LE LABO',
-    category: 'Interactive Promotion Website',
+    category: 'Pop-up + Web Promotion',
+    kind: '개인 작업',
+    duration: '2026.05 – 2026.06',
+    cover: '/lelabo/img/og.jpg',
+    // 케이스 스터디 원본 페이지 (public/lelabo/ 정적 사이트)
+    externalUrl: '/lelabo/',
     sections: {},
   },
 }
